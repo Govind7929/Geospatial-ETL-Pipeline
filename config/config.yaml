@@ -1,0 +1,35 @@
+gee:
+  country: India
+  state: Maharashtra
+  project:
+  start_year: 2018
+  end_year: 2021
+
+datasets:
+  districts: FAO/GAUL/2015/level2
+  ndvi: MODIS/061/MOD13Q1
+  lst: MODIS/061/MOD11A2
+  rainfall: UCSB-CHG/CHIRPS/DAILY
+  water: JRC/GSW1_4/YearlyHistory
+  landcover: MODIS/061/MCD12Q1
+
+scales:
+  ndvi: 250
+  lst: 1000
+  rainfall: 5566
+  water: 30
+  urban: 500
+
+processing:
+  tile_scale: 4
+
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  exports: data/exports
+  logs: logs
+
+outputs:
+  csv: true
+  parquet: true
+  geojson: true

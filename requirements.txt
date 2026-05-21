@@ -1,0 +1,4 @@
+earthengine-api>=1.7,<2
+pandas>=2.2,<3
+pyarrow>=15,<23
+PyYAML>=6,<7
